@@ -1,0 +1,7 @@
+.next
+node_modules
+.claude
+.agents
+
+package-lock.json
+skills-lock.json
